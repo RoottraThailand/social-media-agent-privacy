@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Privacy Policy — Social media draft agent</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; line-height: 1.55; max-width: 42rem; margin: 2rem auto; padding: 0 1.25rem; color: #1a1a1a; }
+    @media (prefers-color-scheme: dark) { body { color: #e8e8e8; } }
+    h1 { font-size: 1.5rem; margin-top: 0; }
+    h2 { font-size: 1.1rem; margin-top: 1.75rem; }
+    p, li { font-size: 0.95rem; }
+    .muted { font-size: 0.85rem; opacity: 0.85; }
+    .box { border: 1px solid #ccc; border-radius: 8px; padding: 1rem 1.1rem; margin: 1.25rem 0; }
+    @media (prefers-color-scheme: dark) { .box { border-color: #444; } }
+  </style>
+</head>
+<body>
+  <h1>Privacy policy</h1>
+  <p class="muted"><strong>Last updated:</strong> March 2026. Internal tool: AI-assisted social drafts with human approval. Not legal advice.</p>
+
+  <div class="box">
+    <p><strong>Operator / contact</strong><br/>
+    Replace this sentence with your company name and a contact email (e.g. privacy@roottra.com).</p>
+  </div>
+
+  <h2>What the software does</h2>
+  <p>Generates draft posts and images (via an AI API), stores drafts on the server, sends approval links by email, and may publish to social networks you configure (e.g. LinkedIn, Meta, Bluesky, X).</p>
+
+  <h2>Data involved</h2>
+  <ul>
+    <li>Draft text, topics, hashtags, images, and image prompts.</li>
+    <li>Draft IDs and secret tokens in review/approve links.</li>
+    <li>Email addresses used for notifications.</li>
+    <li>Server logs (e.g. IPs, timestamps) depending on hosting.</li>
+  </ul>
+
+  <h2>Storage</h2>
+  <p>SQLite (or similar) and image files on the server; API keys in environment variables—not on this page.</p>
+
+  <h2>Third parties</h2>
+  <p>Google (Gemini), configured social APIs, and your SMTP provider. Their policies apply when you use those features.</p>
+
+  <h2>Security & retention</h2>
+  <p>Protect approval links and credentials. Retention is decided by whoever runs the server.</p>
+
+  <h2>Rights</h2>
+  <p>Where laws apply (e.g. GDPR, PDPA), individuals may have access/deletion rights—contact the operator above.</p>
+</body>
+</html>
